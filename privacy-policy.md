@@ -79,6 +79,10 @@ Emails and attachments you send are used to respond and kept without a fixed aut
 
 Apart from Google Analytics on Android, described above, there is no developer-operated analytics or automatic crash-upload service. Diagnostic builds may keep local logs; errors and state changes may appear in system/developer logs. Review logs before sharing. Local databases and exports are not encrypted by the app; device security and your chosen destinations affect protection.
 
+## Languages
+
+English and Spanish are the official languages of Ideal Timers. The store listings and app text in other languages (French, German, Italian, Portuguese, Japanese, Korean and Chinese) are automatic translations provided for convenience. If a translation differs from the English version, the English version applies. This policy is published in English.
+
 ## Audience, website and updates
 
 Ideal Timers is a general-purpose timer app, not specifically designed for or marketed to children.
