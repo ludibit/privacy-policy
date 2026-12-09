@@ -1,6 +1,6 @@
 # Ludibit Privacy Policy
 
-Effective date: **November 12, 2026**
+Effective date: **December 9, 2026**
 
 This policy explains how **Ideal Timers**, developed by **Ludibit**, handles your information. Contact: **[iamludibit@gmail.com](mailto:iamludibit@gmail.com)**.
 
@@ -10,7 +10,7 @@ This policy explains how **Ideal Timers**, developed by **Ludibit**, handles you
 - You choose whether to sync or export backups, which devices to sync with and where to save or share exported files. Device backups follow your operating-system backup settings.
 - AdMob processes advertising information. We do not send your timer content to AdMob.
 - On Android, Google Analytics measures installs and ad revenue so we can see which creator links and ads work. It follows your consent choices and never receives your timer content.
-- The optional AI assistant sends your questions and a summary of your timers, using your own API key, to the AI provider you choose, and only after you accept a notice. We never receive this data.
+- The optional AI assistant sends your questions and a summary of your timers, using your own API key, to the AI provider you choose, and only after you accept a notice. We never receive this data, unless you choose to report a reply to us.
 - Android includes ads and has no in-app purchases. On Windows, Microsoft Store handles the paid app purchase.
 
 ## Your local data
@@ -31,9 +31,11 @@ Exports are readable, unencrypted JSON files containing app database content, in
 
 Ideal Timers includes an optional assistant that answers questions about your timers and can propose changes, such as creating a timer, that you confirm before they apply. It is off until you choose an AI provider (currently OpenAI, Anthropic, Google Gemini or OpenRouter) and enter your own API key from that provider. Before the first request, and again whenever you switch provider, the app shows what will be sent and asks you to accept.
 
-When you ask something, the app sends directly from your device to the provider you chose: your question and the current conversation; names of your boards and timers; totals of your metrics for the selected range; and, only if you turn this on, your history notes. Raw history events, other settings and your API key's value are never included in the conversation. **These requests go straight to the provider; Ludibit does not run a server for the assistant and never receives your questions, answers or key.**
+When you ask something, the app sends directly from your device to the provider you chose: your question and the current conversation; names of your boards and timers; totals of your metrics for the selected range; and, only if you turn this on, your history notes. Raw history events, other settings and your API key's value are never included in the conversation. **These requests go straight to the provider; Ludibit does not run a server for the assistant and never receives your questions, answers or key, except a reply you choose to report as described below.**
 
 The provider processes this data, and bills usage to your key, under its own terms and privacy policy, which may include keeping requests for a period or using them as described there. Review your provider's policies before using the assistant: [OpenAI](https://openai.com/policies/privacy-policy/), [Anthropic](https://www.anthropic.com/legal/privacy), [Google](https://policies.google.com/privacy) and [OpenRouter](https://openrouter.ai/privacy).
+
+**Reporting a reply.** Each assistant reply has a “Report reply” button for offensive, harmful or wrong answers. It opens a Google Form, inside the app where supported, pre-filled with that reply's text, the app version, the app language and the assistant mode (such as the provider's name). You can edit or remove any of it, and add a reason and an optional note, before you choose to send it; nothing is sent if you close the form. The form does not ask for your name or email and does not require signing in. Google Forms processes the submission under [Google's Privacy Policy](https://policies.google.com/privacy), and Ludibit receives it to review the report and improve the assistant's safeguards. We do not reply to reports. Reports are kept until we no longer need them to improve the assistant; to have one deleted, email **[iamludibit@gmail.com](mailto:iamludibit@gmail.com)** with enough of its text for us to find it.
 
 On Android and Windows, your API key is encrypted with the system's secure storage and kept on the device; on other platforms it is kept only for the current session. Assistant settings and, if “Save conversations” is on, your conversations are stored only on this device. They are not synced or included in exports or backups. You can turn off conversation saving, use “Delete conversations” and “Remove key” in the assistant settings, or stop using the assistant at any time.
 
