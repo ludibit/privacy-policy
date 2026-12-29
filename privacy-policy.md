@@ -1,6 +1,6 @@
 # Ludibit Privacy Policy
 
-Effective date: **December 9, 2026**
+Effective date: **December 29, 2026**
 
 This policy explains how **Ideal Timers**, developed by **Ludibit**, handles your information. Contact: **[iamludibit@gmail.com](mailto:iamludibit@gmail.com)**.
 
